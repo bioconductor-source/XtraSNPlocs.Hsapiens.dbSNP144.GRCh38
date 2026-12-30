@@ -1,0 +1,8 @@
+{
+  "filename": "XtraSNPlocs.Hsapiens.dbSNP144.GRCh38_0.99.12.tar.gz",
+  "maintainer": "H. Pages <hpages@fhcrc.org>",
+  "package": "XtraSNPlocs.Hsapiens.dbSNP144.GRCh38",
+  "source_ver": "src/contrib/XtraSNPlocs.Hsapiens.dbSNP144.GRCh38_0.99.12.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/XtraSNPlocs.Hsapiens.dbSNP144.GRCh38_0.99.12.tar.gz",
+  "version": "0.99.12"
+}
